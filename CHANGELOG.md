@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 - 2026-12-03
+
+- ci(release): push the release commit and tag atomically; count only tags main contains (#36) (55ae5ed)
+
 ## 1.0.0 - 2026-11-20
 
 - feat!: 1.0.0 — plan is STABLE; upload and series stay EXPERIMENTAL; breaking changes to a STABLE entry only in a major release (ADR-018) (#35) (920ff13)
